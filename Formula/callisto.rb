@@ -1,8 +1,8 @@
 class Callisto < Formula
   desc "Dependency-aware versioning and releases for Cargo, npm, and PyPI workspaces"
   homepage "https://github.com/orin-dx/callisto"
-  url "https://github.com/orin-dx/callisto/archive/refs/tags/callisto%400.23.0.tar.gz"
-  sha256 "321c63dfe5b3fe6542ed635631bdcaaa93d1ccb091f671b445c5cca94e0cb44f"
+  url "https://github.com/orin-dx/callisto/archive/refs/tags/callisto%400.25.0.tar.gz"
+  sha256 "a4366b7b232563b34a96cfd23f7f552ffd34c4f1342052e75b4c191d67128007"
   license "FSL-1.1-MIT"
   head "https://github.com/orin-dx/callisto.git", branch: "main"
 
