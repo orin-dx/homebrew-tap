@@ -1,8 +1,8 @@
 class Caliper < Formula
   desc "Fast React prop extraction for Storybook and component docs"
   homepage "https://orin-dx.com/tools/caliper/"
-  url "https://github.com/orin-dx/caliper/archive/refs/tags/npm/caliper-docgen@0.12.0.tar.gz"
-  sha256 "845382314818362bb47a67e033e8193b4c5bbd3daaf1a3c49f0732b190dc29a2"
+  url "https://github.com/orin-dx/caliper/archive/refs/tags/npm/caliper-docgen@0.13.0.tar.gz"
+  sha256 "187867663a51bfd1041eefa37ad4ad048026a8f25c15d64d8d554b4437797d71"
   license "FSL-1.1-MIT"
   head "https://github.com/orin-dx/caliper.git", branch: "main"
 
